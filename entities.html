@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <title>Сущности - База данных SushCorp</title>
+    <style>
+        body {
+            background-color: #000000; /* Black background */
+            color: #FFFFFF; /* White text */
+            font-family: 'Courier New', monospace; /* Monospace font for retro feel */
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: #FFFFFF; /* White text */
+            text-shadow: none;
+        }
+        h2 {
+            color: #FFFFFF; /* White headings */
+            border-bottom: 2px solid #FFFFFF;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #FFFFFF;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #333333; /* Dark gray header */
+            color: #FFFFFF;
+        }
+        a {
+            color: #FFFFFF;
+            text-decoration: underline;
+        }
+        a:hover {
+            color: #CCCCCC;
+        }
+        .blink {
+            animation: blink 1s infinite;
+        }
+        @keyframes blink {
+            0%, 50% { opacity: 1; }
+            51%, 100% { opacity: 0; }
+        }
+        .marquee {
+            background-color: #FFFFFF;
+            color: #000000;
+            padding: 5px;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+        nav {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        nav a {
+            margin: 0 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1><span class="blink">Сущности - База данных SushCorp</span></h1>
+    <div class="marquee">
+        <marquee behavior="scroll" direction="left">ПРЕДУПРЕЖДЕНИЕ: Возможен прорыв сдерживания - Действуйте с осторожностью</marquee>
+    </div>
+
+    <script>
+        // Check authentication
+        if (localStorage.getItem('authenticated') !== 'true') {
+            window.location.href = 'login.html';
+        }
+    </script>
+    <nav>
+        <a href="index.html">Главная</a> |
+        <a href="anomalies.html">Аномалии</a> |
+        <a href="entities.html">Сущности</a> |
+        <a href="levels.html">Уровни</a> |
+        <a href="objects.html">Объекты</a>
+    </nav>
+
+    <h2>Список сущностей</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Название</th>
+                <th>Класс</th>
+                <th>Уровень опасности</th>
+                <th>Ссылка</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>ENT-001</td>
+                <td>Рональд Макдональд</td>
+                <td>Аномальная сущность</td>
+                <td>Средний</td>
+                <td><a href="ent-001.html">Подробнее</a></td>
+            </tr>
+            <tr>
+                <td>ENT-002</td>
+                <td>Шамиль Морнингстар</td>
+                <td>Аномальная сущность</td>
+                <td>Высокий</td>
+                <td><a href="ent-002.html">Подробнее</a></td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

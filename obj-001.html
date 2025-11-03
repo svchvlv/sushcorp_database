@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <title>OBJ-001: Перемячики - База данных SushCorp</title>
+    <style>
+        body {
+            background-color: #000000; /* Black background */
+            color: #FFFFFF; /* White text */
+            font-family: 'Courier New', monospace; /* Monospace font for retro feel */
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: #FFFFFF; /* White text */
+            text-shadow: none;
+        }
+        h2 {
+            color: #FFFFFF; /* White headings */
+            border-bottom: 2px solid #FFFFFF;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #FFFFFF;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #333333; /* Dark gray header */
+            color: #FFFFFF;
+        }
+        a {
+            color: #FFFFFF;
+            text-decoration: underline;
+        }
+        a:hover {
+            color: #CCCCCC;
+        }
+        .blink {
+            animation: blink 1s infinite;
+        }
+        @keyframes blink {
+            0%, 50% { opacity: 1; }
+            51%, 100% { opacity: 0; }
+        }
+        .marquee {
+            background-color: #FFFFFF;
+            color: #000000;
+            padding: 5px;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+        nav {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        nav a {
+            margin: 0 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1><span class="blink">OBJ-001: Перемячики - База данных SushCorp</span></h1>
+    <div class="marquee">
+        <marquee behavior="scroll" direction="left">ПРЕДУПРЕЖДЕНИЕ: Возможен прорыв сдерживания - Действуйте с осторожностью</marquee>
+    </div>
+
+    <nav>
+        <a href="index.html">Главная</a> |
+        <a href="anomalies.html">Аномалии</a> |
+        <a href="entities.html">Сущности</a> |
+        <a href="levels.html">Уровни</a> |
+        <a href="objects.html">Объекты</a>
+    </nav>
+
+    <h2>Общая информация</h2>
+    <table>
+        <tr>
+            <th>Название</th>
+            <td>Перемячики</td>
+        </tr>
+        <tr>
+            <th>Класс</th>
+            <td>Аномальная органика / Психо-активный ресурс</td>
+        </tr>
+        <tr>
+            <th>Место появления</th>
+            <td>Туманный Спортзнак (зоны с повышенной концентрацией концептуального тумана).</td>
+        </tr>
+        <tr>
+            <th>Опасность</th>
+            <td>Низкая (при соблюдении дозировки).</td>
+        </tr>
+        <tr>
+            <th>Польза</th>
+            <td>Высокая (восстановление рассудка, стабилизация ментального поля).</td>
+        </tr>
+    </table>
+
+    <h2>Внешний вид и свойства</h2>
+    <p>"Перемячики" — это аномальные пищевые объекты, визуально напоминающие идеальные, золотистые беляши с паром. Они имеют хрустящую, но не ломкую корочку и источают непередаваемый аппетитный аромат свежеприготовленной, сытной домашней еды. Этот запах обладает собственным успокаивающим эффектом.</p>
+    <p>Находясь в непосредственной близости от "Перемячика", разум чувствует "тепло" и покой, будто от воспоминаний о безопасном и уютном месте.</p>
+    <p>Механизм их действия подавляет страх, тревогу и последствия контакта с враждебными ментальными сущностями или аномалиями. Восстанавливает так называемую "ментальную целостность".</p>
+    <h2>Фотография</h2>
+    <img src="Objects/Photos/peremjachiki.jpg" alt="Перемячики" style="max-width: 25%; height: auto;">
+    <p><em>Перемячики в Туманном Спортзнаке</em></p>
+</body>
+    <script>
+        // Check authentication
+        if (localStorage.getItem('authenticated') !== 'true') {
+            window.location.href = 'login.html';
+        }
+    </script>
+</html>

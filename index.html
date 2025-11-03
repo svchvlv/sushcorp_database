@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <title>База данных SushCorp</title>
+    <style>
+        body {
+            background-color: #000000; /* Black background */
+            color: #FFFFFF; /* White text */
+            font-family: 'Courier New', monospace; /* Monospace font for retro feel */
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: #FFFFFF; /* White text */
+            text-shadow: none;
+        }
+        h2 {
+            color: #FFFFFF; /* White headings */
+            border-bottom: 2px solid #FFFFFF;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #FFFFFF;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #333333; /* Dark gray header */
+            color: #FFFFFF;
+        }
+        a {
+            color: #FFFFFF;
+            text-decoration: underline;
+        }
+        a:hover {
+            color: #CCCCCC;
+        }
+        .blink {
+            animation: blink 1s infinite;
+        }
+        @keyframes blink {
+            0%, 50% { opacity: 1; }
+            51%, 100% { opacity: 0; }
+        }
+        .marquee {
+            background-color: #FFFFFF;
+            color: #000000;
+            padding: 5px;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+        .visitor-counter {
+            text-align: center;
+            margin-top: 20px;
+        }
+        nav {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        nav a {
+            margin: 0 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1><span class="blink">Добро пожаловать в базу данных SushCorp</span></h1>
+    <div class="marquee">
+        <marquee behavior="scroll" direction="left">ПРЕДУПРЕЖДЕНИЕ: Возможен прорыв сдерживания - Действуйте с осторожностью</marquee>
+    </div>
+
+    <nav>
+        <a href="index.html">Главная</a> |
+        <a href="anomalies.html">Аномалии</a> |
+        <a href="entities.html">Сущности</a> |
+        <a href="levels.html">Уровни</a> |
+        <a href="objects.html">Объекты</a>
+    </nav>
+
+    <h2>Последние обновления</h2>
+    <ul>
+        <li><strong>AN-001: Данила</strong> - Добавлена новая аномалия с фотографией и подробным описанием.</li>
+        <li><strong>OBJ-001: Перемячики</strong> - Добавлен новый объект с фотографией и характеристиками.</li>
+        <li><strong>LVL-001: Туманный Спортзнак</strong> - Добавлен новый уровень с каруселью из 9 фотографий.</li>
+    </ul>
+
+    <h2>Статистика базы данных</h2>
+    <table>
+        <tr>
+            <th>Категория</th>
+            <th>Количество записей</th>
+        </tr>
+        <tr>
+            <td>Аномалии</td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td>Сущности</td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td>Уровни</td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td>Объекты</td>
+            <td>1</td>
+        </tr>
+    </table>
+
+    <h2>Система безопасности</h2>
+    <p>База данных защищена многоуровневой системой аутентификации. Доступ предоставляется только авторизованным сотрудникам SushCorp.</p>
+    <p><strong>Текущий статус:</strong> <span style="color: #00FF00;">ЗАЩИЩЕНО</span></p>
+
+    <h2>Контакты</h2>
+    <p>Для вопросов по безопасности или добавлению новых записей обращайтесь к администратору базы данных.</p>
+    <p><em>Последнее обновление: 03.11.2025</em></p>
+
+    <div class="visitor-counter">
+        <p>Вы посетитель номер: <strong>000001</strong></p>
+        <p><a href="#">[В разработке - Скоро больше записей!]</a></p>
+    </div>
+
+    <script>
+        // Check authentication
+        if (localStorage.getItem('authenticated') !== 'true') {
+            window.location.href = 'login.html';
+        }
+
+        // Simple visitor counter simulation
+        let count = localStorage.getItem('visitorCount') || 0;
+        count++;
+        localStorage.setItem('visitorCount', count);
+        document.querySelector('.visitor-counter strong').textContent = count.toString().padStart(6, '0');
+    </script>
+</body>
+</html>

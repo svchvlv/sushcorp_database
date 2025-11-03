@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <title>LVL-001: Туманный Спортзнак - База данных SushCorp</title>
+    <style>
+        body {
+            background-color: #000000; /* Black background */
+            color: #FFFFFF; /* White text */
+            font-family: 'Courier New', monospace; /* Monospace font for retro feel */
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: #FFFFFF; /* White text */
+            text-shadow: none;
+        }
+        h2 {
+            color: #FFFFFF; /* White headings */
+            border-bottom: 2px solid #FFFFFF;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #FFFFFF;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #333333; /* Dark gray header */
+            color: #FFFFFF;
+        }
+        a {
+            color: #FFFFFF;
+            text-decoration: underline;
+        }
+        a:hover {
+            color: #CCCCCC;
+        }
+        .blink {
+            animation: blink 1s infinite;
+        }
+        @keyframes blink {
+            0%, 50% { opacity: 1; }
+            51%, 100% { opacity: 0; }
+        }
+        .marquee {
+            background-color: #FFFFFF;
+            color: #000000;
+            padding: 5px;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+        nav {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        nav a {
+            margin: 0 10px;
+        }
+        .carousel {
+            position: relative;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .carousel img {
+            width: 100%;
+            height: auto;
+            display: none;
+        }
+        .carousel img.active {
+            display: block;
+        }
+        .carousel button {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgba(0, 0, 0, 0.5);
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+        }
+        .carousel .prev {
+            left: 10px;
+        }
+        .carousel .next {
+            right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1><span class="blink">LVL-001: Туманный Спортзнак - База данных SushCorp</span></h1>
+    <div class="marquee">
+        <marquee behavior="scroll" direction="left">ПРЕДУПРЕЖДЕНИЕ: Возможен прорыв сдерживания - Действуйте с осторожностью</marquee>
+    </div>
+
+    <nav>
+        <a href="index.html">Главная</a> |
+        <a href="anomalies.html">Аномалии</a> |
+        <a href="entities.html">Сущности</a> |
+        <a href="levels.html">Уровни</a> |
+        <a href="objects.html">Объекты</a>
+    </nav>
+
+    <h2>Общая информация</h2>
+    <table>
+        <tr>
+            <th>Название</th>
+            <td>Туманный Спортзнак</td>
+        </tr>
+        <tr>
+            <th>Статус</th>
+            <td>Изолированная, нестабильная, психоактивная зона.</td>
+        </tr>
+        <tr>
+            <th>Угрозы</th>
+            <td>Ментальная эрозия, фантомные сущности, потеря ориентации, авто-анициализация.</td>
+        </tr>
+        <tr>
+            <th>Ресурсы</th>
+            <td>Психотропные аномальные объекты, относительная физическая безопасность.</td>
+        </tr>
+    </table>
+
+    <h2>Описание</h2>
+    <p>Туманный Спортзнак — это не место в привычном понимании. Это ловушка для разума, карманное измерение, рожденное из коллективной ностальгии и тоски по простому прошлому. Попасть сюда можно не пройдя через портал, а выпав из реальности. Достаточно на качелях отпустить сознание и с головой погрузиться в воспоминания о детстве — и вот, ты уже здесь.</p>
+    <p>Реальность уровня — это бесконечный, плотный, молочно-белый туман, пронизанный тишиной. Видимость редко превышает 10-20 метров. Очертания знакомых объектов — качелей, машины, поля — угадываются как смутные, размытые тени, будто кто-стёр мир ластиком. Воздух влажный, прохладный и на удивление чистый, но пахнет старой листвой, влажной резиной от мячей и далёким, едва уловимым ароматом детской столовой.</p>
+    <p>Главная особенность уровня — его психотропная природа. Туман не просто скрывает объекты, он поглощает звук, искажает расстояние и питается мыслями. Чем дольше вы здесь находитесь, тем более одиноким и забытым вы себя чувствуете.</p>
+
+    <h2>Фотографии</h2>
+    <div class="carousel">
+        <img src="Levels/Photos/photo_1_fs.jpg" alt="Туманный Спортзнак 1" class="active">
+        <img src="Levels/Photos/photo_2_fs.jpg" alt="Туманный Спортзнак 2">
+        <img src="Levels/Photos/photo_3_fs.jpg" alt="Туманный Спортзнак 3">
+        <img src="Levels/Photos/photo_4_fs.jpg" alt="Туманный Спортзнак 4">
+        <img src="Levels/Photos/photo_5_fs.jpg" alt="Туманный Спортзнак 5">
+        <img src="Levels/Photos/photo_6_fs.jpg" alt="Туманный Спортзнак 6">
+        <img src="Levels/Photos/photo_7_fs.jpg" alt="Туманный Спортзнак 7">
+        <img src="Levels/Photos/photo_8_fs.jpg" alt="Туманный Спортзнак 8">
+        <button class="prev" onclick="prevImage()">&#10094;</button>
+        <button class="next" onclick="nextImage()">&#10095;</button>
+    </div>
+    <p><em>Фотографии Туманного Спортзнака: виды сквозь туман</em></p>
+
+    <script>
+        let currentIndex = 0;
+        const images = document.querySelectorAll('.carousel img');
+
+        function showImage(index) {
+            images.forEach((img, i) => {
+                img.classList.toggle('active', i === index);
+            });
+        }
+
+        function nextImage() {
+            currentIndex = (currentIndex + 1) % images.length;
+            showImage(currentIndex);
+        }
+
+        function prevImage() {
+            currentIndex = (currentIndex - 1 + images.length) % images.length;
+            showImage(currentIndex);
+        }
+
+        // Check authentication
+        if (localStorage.getItem('authenticated') !== 'true') {
+            window.location.href = 'login.html';
+        }
+    </script>
+</body>
+</html>
