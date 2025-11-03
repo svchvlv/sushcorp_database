@@ -63,6 +63,54 @@
         }
         nav a {
             margin: 0 10px;
+            display: inline-block;
+        }
+        @media (max-width: 768px) {
+            nav a {
+                display: block;
+                margin: 5px 0;
+            }
+            table {
+                font-size: 14px;
+                overflow-x: auto;
+                display: block;
+                white-space: nowrap;
+            }
+            th, td {
+                padding: 8px 4px;
+            }
+            h1 {
+                font-size: 24px;
+            }
+            img {
+                max-width: 50% !important;
+            }
+        }
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+            h1 {
+                font-size: 20px;
+            }
+            h2 {
+                font-size: 18px;
+            }
+            table {
+                font-size: 12px;
+            }
+            th, td {
+                padding: 6px 2px;
+            }
+            .marquee {
+                font-size: 12px;
+                padding: 3px;
+            }
+            img {
+                width: 133.33% !important;
+                max-width: none !important;
+                height: auto;
+            }
         }
     </style>
 </head>
@@ -106,7 +154,7 @@
 </body>
 </html>
     <h2>Фотография</h2>
-    <img src="Anomalies/Photos/danila.jpg" alt="Данила" style="max-width: 20%; height: auto;">
+    <img src="Anomalies/Photos/danila.jpg" alt="Данила" style="width: 100%; max-width: 400px; height: auto;">
     <script>
         // Check authentication
         if (localStorage.getItem('authenticated') !== 'true') {

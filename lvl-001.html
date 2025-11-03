@@ -63,6 +63,52 @@
         }
         nav a {
             margin: 0 10px;
+            display: inline-block;
+        }
+        @media (max-width: 768px) {
+            nav a {
+                display: block;
+                margin: 5px 0;
+            }
+            table {
+                font-size: 14px;
+                overflow-x: auto;
+                display: block;
+                white-space: nowrap;
+            }
+            th, td {
+                padding: 8px 4px;
+            }
+            h1 {
+                font-size: 24px;
+            }
+            .carousel img {
+                max-width: 80% !important;
+            }
+        }
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+            h1 {
+                font-size: 20px;
+            }
+            h2 {
+                font-size: 18px;
+            }
+            table {
+                font-size: 12px;
+            }
+            th, td {
+                padding: 6px 2px;
+            }
+            .marquee {
+                font-size: 12px;
+                padding: 3px;
+            }
+            .carousel img {
+                max-width: 90% !important;
+            }
         }
         .carousel {
             position: relative;

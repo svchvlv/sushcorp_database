@@ -63,6 +63,54 @@
         }
         nav a {
             margin: 0 10px;
+            display: inline-block;
+        }
+        @media (max-width: 768px) {
+            nav a {
+                display: block;
+                margin: 5px 0;
+            }
+            table {
+                font-size: 14px;
+                overflow-x: auto;
+                display: block;
+                white-space: nowrap;
+            }
+            th, td {
+                padding: 8px 4px;
+            }
+            h1 {
+                font-size: 24px;
+            }
+            img {
+                max-width: 50% !important;
+            }
+        }
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+            h1 {
+                font-size: 20px;
+            }
+            h2 {
+                font-size: 18px;
+            }
+            table {
+                font-size: 12px;
+            }
+            th, td {
+                padding: 6px 2px;
+            }
+            .marquee {
+                font-size: 12px;
+                padding: 3px;
+            }
+            img {
+                width: 133.33% !important;
+                max-width: none !important;
+                height: auto;
+            }
         }
     </style>
 </head>
@@ -109,7 +157,7 @@
     <p>Находясь в непосредственной близости от "Перемячика", разум чувствует "тепло" и покой, будто от воспоминаний о безопасном и уютном месте.</p>
     <p>Механизм их действия подавляет страх, тревогу и последствия контакта с враждебными ментальными сущностями или аномалиями. Восстанавливает так называемую "ментальную целостность".</p>
     <h2>Фотография</h2>
-    <img src="Objects/Photos/peremjachiki.jpg" alt="Перемячики" style="max-width: 25%; height: auto;">
+    <img src="Objects/Photos/peremjachiki.jpg" alt="Перемячики" style="width: 100%; max-width: 400px; height: auto;">
     <p><em>Перемячики в Туманном Спортзнаке</em></p>
 </body>
     <script>
